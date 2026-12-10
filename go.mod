@@ -21,9 +21,9 @@ require (
 	github.com/goreleaser/nfpm/v2 v2.49.0
 	github.com/hashicorp/go-retryablehttp v0.7.8
 	github.com/invopop/jsonschema v0.14.0
-	github.com/johannesboyne/gofakes3 v1.2.0
+	github.com/johannesboyne/gofakes3 v1.3.0
 	github.com/joho/godotenv v1.5.1
-	github.com/klauspost/compress v1.20.4
+	github.com/klauspost/compress v1.20.5
 	github.com/moby/moby/api v1.57.0
 	github.com/pb33f/ordered-map/v2 v2.3.2
 	github.com/pierrec/lz4 v2.6.1+incompatible
