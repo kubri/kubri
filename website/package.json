@@ -21,7 +21,7 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
+    "@biomejs/biome": "^2.6.12",
     "@docusaurus/core": "^3.10.2",
     "@docusaurus/module-type-aliases": "^3.10.2",
     "@docusaurus/preset-classic": "^3.10.2",
@@ -30,7 +30,7 @@
     "@mdx-js/react": "^3.1.1",
     "docusaurus-plugin-sass": "^0.2.7",
     "prism-react-renderer": "^2.4.1",
-    "sass": "^1.108.2",
+    "sass": "^2.3.0",
     "typescript": "^5.9.3"
   },
   "browserslist": {
